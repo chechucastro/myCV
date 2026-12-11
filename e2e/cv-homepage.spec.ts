@@ -48,8 +48,10 @@ test.describe('CV Homepage', () => {
     // Check name is displayed (h1 in hero section)
     await expect(page.getByRole('heading', { name: /Chechu Castro/i }).first()).toBeVisible()
 
-    // Check job title is displayed
-    await expect(page.getByText(/Senior UI Frontend Developer - VueJS/i)).toBeVisible()
+    // Check job title is displayed in the hero (also appears in employment history)
+    await expect(
+      page.locator('#hero-section').getByText(/Senior UI Frontend Developer - VueJS/i),
+    ).toBeVisible()
   })
 
   test('should have accessible skip to content link', async ({ page }) => {
@@ -189,8 +191,10 @@ test.describe('CV Homepage', () => {
       page.getByRole('heading', { name: /Employment history|Historial de empleo|Historique/i }),
     ).toBeVisible()
 
-    // Check company names (using translation-aware approach)
-    await expect(page.getByText(/Fairlyne/i)).toBeVisible()
+    // Check current and recent company names as headings (profile text may also mention them)
+    await expect(page.getByRole('heading', { name: /^Ebiquity plc$/i })).toBeVisible()
+    await expect(page.getByRole('heading', { name: /^Repsol$/i })).toBeVisible()
+    await expect(page.getByRole('heading', { name: /^Fairlyne$/i })).toBeVisible()
 
     // Check that at least one position is visible
     const positionHeadings = page.locator('article[aria-label="Employment entry"] h4')
@@ -210,15 +214,25 @@ test.describe('CV Homepage', () => {
       .filter({ has: certificationsHeading })
 
     // Certifications are sorted by date and only a subset is shown by default.
-    await expect(page.getByText(/Vibe Coding Your First Agent with Google Gemini/i)).toBeVisible()
-    await expect(page.getByText(/TypeScript Essential Training/i)).toBeVisible()
+    await expect(
+      certificationsSection.getByText(/Level Up: Advanced SQL/i),
+    ).toBeVisible()
+    await expect(certificationsSection.getByText(/Learning Nuxt\.js/i)).toBeVisible()
 
     // Expand certifications and verify older entries become visible.
     const showMoreButton = certificationsSection.getByRole('button', {
       name: /show more|mostrar más|afficher plus/i,
     })
     await showMoreButton.click({ timeout: 3000 })
-    await expect(page.getByText(/Tailwind CSS 4 Essential Training/i)).toBeVisible()
+    await expect(
+      certificationsSection.getByText(/Vibe Coding Your First Agent with Google Gemini/i),
+    ).toBeVisible()
+    await expect(
+      certificationsSection.getByText(/TypeScript Essential Training/i),
+    ).toBeVisible()
+    await expect(
+      certificationsSection.getByText(/Tailwind CSS 4 Essential Training/i),
+    ).toBeVisible()
 
     // Check View Certificate links exist
     const certLinks = page.getByRole('link', { name: /view.*certificate/i })
