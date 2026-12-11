@@ -39,7 +39,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.11.0",
     "@lhci/cli": "^0.15.1",
-    "@playwright/test": "^1.56.1",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4.1.17",
     "@tsconfig/node22": "^22.0.5",
     "@types/jsdom": "^27.0.0",
@@ -72,9 +72,9 @@
     "vue-tsc": "^3.1.4"
   },
   "optionalDependencies": {
+    "@rolldown/binding-linux-x64-gnu": "^1.0.0-beta.51",
     "@rollup/rollup-linux-x64-gnu": "^4.53.3",
-    "lightningcss-linux-x64-gnu": "^1.30.2",
     "@tailwindcss/oxide-linux-x64-gnu": "^4.1.17",
-    "@rolldown/binding-linux-x64-gnu": "^1.0.0-beta.51"
+    "lightningcss-linux-x64-gnu": "^1.30.2"
   }
 }

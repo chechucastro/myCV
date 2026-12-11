@@ -153,6 +153,7 @@ jobs:
 
   test-e2e:
     name: E2E Tests (Playwright)
+    # Playwright 1.61+ supports Ubuntu 26.04 (ubuntu-latest). Keep chromium deps install explicit.
     runs-on: ubuntu-latest
     needs: [type-check, lint, format, test-unit]
     strategy:
@@ -202,9 +203,12 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-playwright-chromium-
 
+      - name: Install Playwright OS dependencies
+        run: npx playwright install-deps chromium
+
       - name: Install Playwright browsers
         if: steps.playwright-cache.outputs.cache-hit != 'true'
-        run: npx playwright install chromium --with-deps
+        run: npx playwright install chromium
 
       - name: Run Playwright e2e tests
         run: npm run test:e2e
