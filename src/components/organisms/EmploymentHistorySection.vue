@@ -60,6 +60,9 @@ const { t, tm, locale } = useI18n()
  * Only includes companies that have webp files in the company-logos folder
  */
 const COMPANY_LOGOS_MAP: Record<string, string> = {
+  ebiquity: 'ebiquity.webp',
+  repsol: 'repsol.webp',
+  'career-break': 'thepower.webp',
   'accor-hotels': 'accor.webp',
   'bouygues-immobilier': 'bouygues.webp',
   'der-gruene-punkt': 'der-gruene-punkt.webp',
@@ -119,6 +122,11 @@ const companyHistory = computed<CompanyHistory[]>(() => {
         companyLogo: `/company-logos/${COMPANY_LOGOS_MAP[companyKey]}`,
         positions,
       }
+    })
+    .sort((a, b) => {
+      const aStart = a.positions[0]?.startDate || ''
+      const bStart = b.positions[0]?.startDate || ''
+      return bStart.localeCompare(aStart)
     })
 })
 const showAll = ref<boolean>(false)

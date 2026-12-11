@@ -86,6 +86,7 @@ import { useFormatters } from '@/composables/useFormatters'
  */
 const languages: Language[] = [
   { name: 'Spanish', level: 'Native' },
+  { name: 'Galician', level: 'Native' },
   { name: 'English', level: 'Fluent' },
   { name: 'French', level: 'Professional' },
   { name: 'Portuguese', level: 'Professional' },

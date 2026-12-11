@@ -49,7 +49,7 @@ test.describe('CV Homepage', () => {
     await expect(page.getByRole('heading', { name: /Chechu Castro/i }).first()).toBeVisible()
 
     // Check job title is displayed
-    await expect(page.getByText(/UI Frontend Web Developer/i)).toBeVisible()
+    await expect(page.getByText(/Senior UI Frontend Developer - VueJS/i)).toBeVisible()
   })
 
   test('should have accessible skip to content link', async ({ page }) => {

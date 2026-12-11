@@ -65,8 +65,8 @@ const personalProjectsMetadata: Array<{
 }> = [
   {
     googlePlayUrl: 'https://play.google.com/store/apps/details?id=com.clima.weather',
-    startDate: '2025-11-15',
-    endDate: '2026-01-15',
+    startDate: '2026-02-01',
+    endDate: '2026-03-31',
   },
   {
     projectUrl: 'https://dogs-shelter.pages.dev/',

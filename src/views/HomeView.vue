@@ -9,8 +9,8 @@
       :show-name-in-nav="showNameInNav"
       :show-nav="showNav"
       :name="contactInfo?.name || 'Chechu Castro'"
-      :job-title="contactInfo?.jobTitle || 'UI Frontend Web Developer'"
-      :tech-stack="contactInfo?.techStack || 'VueJS • Quasar • Nuxt • TailwindCSS'"
+      :job-title="contactInfo?.jobTitle || 'Senior UI Frontend Developer - VueJS'"
+      :tech-stack="contactInfo?.techStack || 'VueJS • TypeScript • TailwindCSS • PrimeVue'"
       :profile-image="contactInfo?.profileImage || '/chechuLinkedInOpentoWork.webp'"
       @collapse-hero="handleCollapseHero"
     />

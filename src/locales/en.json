@@ -55,7 +55,8 @@
       "french": "French",
       "english": "English",
       "portuguese": "Portuguese",
-      "italian": "Italian"
+      "italian": "Italian",
+      "galician": "Galician"
     }
   },
   "theme": {
@@ -105,11 +106,11 @@
   "articles": {
     "profile": {
       "title": "Profile",
-      "body": "Front-End Web developer with 15+ years of experience building scalable, high-performance, and responsive web applications. Specialized in Vue 3, Quasar framework, Nuxt 4 and Tailwind CSS/ Bootstrap to develop modern UI systems for enterprise, e-commerce, and SaaS platforms. Skilled in modular front-end architecture, atomic design systems, and cross-functional collaboration with design and backend teams.\n\nDemonstrated success in improving web performance, reducing technical debt, and optimizing developer workflows using modern frameworks, reusable components, and CI/CD pipelines."
+      "body": "Senior UI Frontend Developer with 15+ years of experience building scalable, high-performance, and responsive web applications. Currently at Ebiquity plc delivering analytics platforms and design systems with Vue 3, TypeScript, Tailwind CSS and PrimeVue. Previously engineered industrial planning tools at Repsol and ticket-resale platforms at Fairlyne for brands such as Transavia, OUIGO and Royal Air Maroc. Skilled in modular front-end architecture, atomic design systems, Storybook-driven component libraries, and cross-functional collaboration with design and backend teams.\n\nDemonstrated success in improving web performance, reducing technical debt, and optimizing developer workflows using modern frameworks, reusable components, accessibility best practices, and CI/CD pipelines."
     },
     "coreCompetencies": {
       "title": "Core Competencies",
-      "body": "Front-End Development • Vue.js 2/3 • Nuxt 3/4 • Tailwind CSS • Tailwind variants • Bootstrap • Vuetify • TypeScript • JavaScript (ES6+) • Responsive Web Design (RWD) • UI Implementation • Component Libraries • Atomic Design • SOLID principles • Agile Methodologies • RESTful APIs • Figma • Git • Unit Testing • Cypress • Vitest • Playwright • Vite • Axios • Sass • Less • Stylus • Html • Mjml • Email templates • Twig • AWS/S3 • Lighthouse • Swagger • Jira • Scrum and agile methodologies"
+      "body": "Front-End Development • Vue.js 2/3 • Nuxt 3/4 • Tailwind CSS • Tailwind variants • PrimeVue • Pinia • Storybook • Quasar • Bootstrap • Vuetify • TypeScript • JavaScript (ES6+) • Responsive Web Design (RWD) • UI Implementation • Component Libraries • Atomic Design • SOLID principles • Agile Methodologies • RESTful APIs • GraphQL • Figma • Git • Unit Testing • Cypress • Vitest • Playwright • Vite • Axios • Sass • Less • Stylus • Html • Mjml • Email templates • Twig • AWS/S3 • Lighthouse • Swagger • Jira • Scrum and agile methodologies"
     },
     "editorsIDE": {
       "title": "Editors/IDE",
@@ -118,6 +119,60 @@
     "employment": {
       "title": "Employment history",
       "companies": {
+        "ebiquity": {
+          "name": "Ebiquity plc",
+          "positions": [
+            {
+              "position": "Senior UI Frontend Developer - VueJS",
+              "description": [
+                "Contributed to Analytics Portal, a multi-tenant platform for analytics, modelling and media optimisation spanning a Django backend and Vue 3 frontend",
+                "Delivered forecasting, data exploration, visualisation, secure file uploads and account management, integrating REST and GraphQL APIs, Power BI, AWS services and Celery",
+                "Built the Effectiveness Design System with 47 reusable Vue 3 + TypeScript components, design tokens, Storybook documentation, accessibility and responsive layouts",
+                "Strengthened quality with Vitest, axe, Playwright and visual regression coverage, documenting installation and integration patterns for shared UI adoption"
+              ],
+              "techStack": "Vue 3 • TypeScript • Storybook • Vitest • Playwright • Tailwind CSS • PrimeVue • Changesets • GitHub Packages • GraphQL • REST • AWS • Power BI • Celery",
+              "startDate": "2026-11-01",
+              "city": "London",
+              "workType": "remote",
+              "contractType": "permanent"
+            }
+          ]
+        },
+        "repsol": {
+          "name": "Repsol",
+          "positions": [
+            {
+              "position": "UI/UX Frontend Software Engineer - VueJS",
+              "description": [
+                "Developed PrioOT, a web application for planning and managing industrial work orders with Gantt visualisation, filtering and workforce scheduling",
+                "Delivered AI-assisted planning, shift change tracking, configurable timelines and hierarchical relationships between orders",
+                "Integrated corporate APIs and Azure enterprise authentication, with automated testing across the Vue 3 stack"
+              ],
+              "techStack": "Vue 3 • TypeScript • Pinia • Vite • PrimeVue • Azure AD • Vitest • RESTful APIs • Git",
+              "startDate": "2026-06-01",
+              "endDate": "2026-11-30",
+              "city": "Madrid",
+              "workType": "remote",
+              "contractType": "permanent"
+            }
+          ]
+        },
+        "career-break": {
+          "name": "Career break",
+          "positions": [
+            {
+              "position": "Professional development",
+              "description": [
+                "Intensive Master’s program at thePower: Full Stack Developer | AI | UX/UI & Mobile Specialist (Computer Software Engineering)",
+                "Focused on end-to-end application development, strengthening full-stack, AI and UX/UI skills alongside personal product work"
+              ],
+              "techStack": "Full Stack • AI • UX/UI • Mobile",
+              "startDate": "2025-12-01",
+              "endDate": "2026-09-30",
+              "city": "Madrid"
+            }
+          ]
+        },
         "fairlyne": {
           "name": "Fairlyne",
           "positions": [
@@ -134,7 +189,7 @@
               ],
               "techStack": "Vue 3 • Nuxt 4 • Nuxt Layers • Quasar • Tailwind CSS • Tailwind Variants • Sass • Reka UI • TypeScript • Axios • Vite • i18n • mjml • AWS/S3 • Zod • Swagger • Postman • RESTful APIs • Responsive Design • Git • Figma • Jira • Scrum and agile methodologies",
               "startDate": "2023-10-01",
-              "endDate": "2025-10-31",
+              "endDate": "2025-12-31",
               "city": "Paris",
               "workType": "remote",
               "contractType": "freelance"
@@ -173,8 +228,8 @@
                 "Strengthened code reliability by introducing Jest and Vue Test Utils, cutting regression incidents by 25% across sprints"
               ],
               "techStack": "Vue 3 • Vite • Pinia • Bootstrap Vue • Bootstrap 5 • Sass • HTML5 • ES6+ • AWS S3 • Python • DynamoDB • AWS Lambda • Jest • Vue Test Utils • Vitest • Agile • Kanban",
-              "startDate": "2022-04-01",
-              "endDate": "2023-02-28",
+              "startDate": "2022-01-01",
+              "endDate": "2023-03-31",
               "city": "Hamburg",
               "workType": "remote",
               "contractType": "freelance"
@@ -388,6 +443,17 @@
       "title": "Education",
       "items": [
         {
+          "degree": "Master's in Full Stack Developer | AI | UX/UI & Mobile Specialist",
+          "institution": "thePower",
+          "fieldOfStudy": "Computer Software Engineering",
+          "location": "Spain",
+          "highlights": [
+            "Full Stack development with modern web technologies",
+            "AI applied to product and engineering workflows",
+            "UX/UI and Mobile specialization"
+          ]
+        },
+        {
           "degree": "Tourism and Travel Services Management",
           "institution": "IATA Training and Development Institute",
           "fieldOfStudy": "Tourism and Travel Services Management",
@@ -404,11 +470,25 @@
       "title": "Licenses & certifications",
       "items": [
         {
-          "title": "Tailwind CSS 4 Essential Training",
+          "title": "Level Up: Advanced SQL",
           "issuedBy": "LinkedIn",
-          "issuedDate": "2025-10-04",
+          "issuedDate": "2026-08-01",
           "certificateImage": "/linkedin-learning-logo.svg",
-          "certificateLink": "https://www.linkedin.com/learning/certificates/90a8a80ac0516653c21fa6ad946aba9802f7fdc1224d483b2b6e31ae15a95682"
+          "certificateLink": "https://www.linkedin.com/learning/certificates/d69bb55ccaf6172cc51791542bf390c8086197d33942401e31280db82ba366c9"
+        },
+        {
+          "title": "Learning Nuxt.js",
+          "issuedBy": "LinkedIn",
+          "issuedDate": "2026-07-01",
+          "certificateImage": "/linkedin-learning-logo.svg",
+          "certificateLink": "https://www.linkedin.com/learning/certificates/cd1cbc480d9d8a97df9db6ffae47b0c95147990d47ec8dd3fced230ae503d4e9"
+        },
+        {
+          "title": "Vibe Coding Your First Agent with Google Gemini",
+          "issuedBy": "LinkedIn",
+          "issuedDate": "2026-04-17",
+          "certificateImage": "/linkedin-learning-logo.svg",
+          "certificateLink": "https://www.linkedin.com/learning/certificates/3a3af2ab148c7a6540f2ba1673523ebf64a50a8434399411351b5f1d9be8d76d"
         },
         {
           "title": "TypeScript Essential Training",
@@ -418,11 +498,11 @@
           "certificateLink": "https://www.linkedin.com/learning/certificates/bedaa6d32d983da28513d82821c0a493708d52189c39aa36c715eddadd1c5eef"
         },
         {
-          "title": "Vibe Coding Your First Agent with Google Gemini",
+          "title": "Tailwind CSS 4 Essential Training",
           "issuedBy": "LinkedIn",
-          "issuedDate": "2026-04-17",
+          "issuedDate": "2025-10-04",
           "certificateImage": "/linkedin-learning-logo.svg",
-          "certificateLink": "https://www.linkedin.com/learning/certificates/3a3af2ab148c7a6540f2ba1673523ebf64a50a8434399411351b5f1d9be8d76d"
+          "certificateLink": "https://www.linkedin.com/learning/certificates/90a8a80ac0516653c21fa6ad946aba9802f7fdc1224d483b2b6e31ae15a95682"
         }
       ]
     },
@@ -431,7 +511,7 @@
       "items": [
         {
           "title": "Clima",
-          "description": "Clima is a modern weather app for Android. Check the weather in real time, save favorite cities, receive persistent notifications and enjoy an elegant design. Multilingual and with secure authentication.",
+          "description": "Clima is a modern weather app for Android. Check the weather in real time, save favorite cities, receive persistent notifications and enjoy an elegant design. Multilingual and with secure authentication. Reached 18,000 downloads in the first month.",
           "techStack": "Vue 3 • TypeScript • Vite • Vue Router • Pinia • Tailwind CSS • Element Plus • Firebase • SendGrid • Capacitor • Leaflet • turf • Chart.js • Playwright • Vitest • Cloudflare R2 • Firebase: Cloud Functions, Firestore, Authentication"
         },
         {

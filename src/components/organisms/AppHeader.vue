@@ -74,8 +74,8 @@ interface Props {
 
 withDefaults(defineProps<Props>(), {
   name: 'Chechu Castro',
-  jobTitle: 'UI Frontend Web Developer',
-  techStack: 'VueJS • Quasar • Nuxt • TailwindCSS',
+  jobTitle: 'Senior UI Frontend Developer - VueJS',
+  techStack: 'VueJS • TypeScript • TailwindCSS • PrimeVue',
   profileImage: '/chechuLinkedInOpentoWork.webp',
   showNav: false,
 })

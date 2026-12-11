@@ -49,7 +49,12 @@ const articleSections = computed<ArticleSection[]>(() => {
     education: [
       {
         educationKey: 0,
-        startDate: '1994-01-01',
+        startDate: '2026-03-01',
+        endDate: '2027-03-31',
+      },
+      {
+        educationKey: 1,
+        startDate: '1997-01-01',
         endDate: '1998-12-31',
       },
     ],
